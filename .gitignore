@@ -19,6 +19,7 @@ dist/
 
 # local SQLite DB — never commit
 apps/backend/data/
+apps/backend-django/jobcopilot.db
 
 # extension zip packages
 *.zip

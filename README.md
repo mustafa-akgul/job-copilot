@@ -93,6 +93,9 @@ job-copilot/
 
 Full interactive docs available at `/docs` when running locally.
 
+`/api/v1/applications` also exists as a Django service in [`apps/backend-django`](apps/backend-django). One test suite in
+[`apps/contract-tests`](apps/contract-tests) runs against both servers.
+
 ---
 
 ## Local development

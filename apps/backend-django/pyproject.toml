@@ -1,0 +1,20 @@
+[project]
+name = "job-copilot-django"
+version = "0.1.0"
+description = "Django version of the /api/v1/applications endpoint of Job Copilot."
+requires-python = ">=3.11"
+dependencies = [
+    "django>=5.2,<7",
+    "djangorestframework>=3.16",
+    "django-cors-headers>=4.6",
+    "pyjwt>=2.9",
+    "psycopg[binary]>=3.2",
+    "uvicorn>=0.30",
+]
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools]
+packages = ["jobtracker", "applications", "applications.migrations"]
